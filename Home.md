@@ -1,3 +1,3 @@
 |left | right|
 |--------|---------|
-|this is the right side|Und dieses ist die linke Seite auf Deutsch|
+|Based on Andy Allan’s OSM-Style the OSM-data is loaded to the postgres/postGIS database with osm2pgsql. You need an *Style.txt* file to genarate the right columns in the database. In Andy Allan’s *Style.txt* template is no column to design the hiking lines/ways, so we add the column `sac_scale` to *OptimapCustom.style.txt*. See the example below:|Ausgehend vom OSM-Stil von Andy Allan, werden OSM-Daten mittels osm2pgsql in eine  postgres/postGIS-DB eingeladen. Dafür wird eine *Style.txt*-Datei benötigt, die das Anlegen der Spalten in der DB regelt. Da in der Vorlage von Andy Allan nicht alles enthalten ist was für die Gestaltung der komoot-Karte nötig ist, muss hier die Spalte `sac_scale` hinzugefügt werden.|
